@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Блог</title>
+
+<style>
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    min-height: 100vh;
+    background: #ffffff;   /* Ақ фон */
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #0d6efd;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* ===== NAV ===== */
+.nav-container {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-btn {
+    padding: 8px 16px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: white;
+    color: #0d6efd;
+}
+
+.nav-btn.active {
+    background-color: white;
+    color: #0d6efd;
+}
+
+/* ===== MAIN ===== */
+main {
+    flex: 1;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* ===== ARTICLE ===== */
+article {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+article h2 {
+    color: #0d6efd;
+    margin-bottom: 8px;
+}
+
+time {
+    font-size: 14px;
+    color: #777;
+}
+
+article p {
+    margin: 15px 0;
+    line-height: 1.8;
+}
+
+section h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #0d6efd;
+}
+
+ul, ol {
+    margin-left: 25px;
+    line-height: 1.8;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #f1f1f1;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Менің блогым</h1>
+    <nav class="nav-container">
+        <a href="index.html" class="nav-btn active">Басты бет</a>
+    </nav>
+</header>
+
+<main>
+
+<article>
+    <h2>IT саласын таңдаудың себебі</h2>
+    <time datetime="2026-01-20">20 қаңтар 2026</time>
+
+    <p>
+        Қазіргі таңда IT саласы ең сұранысқа ие бағыттардың бірі.
+        Бағдарламалау, веб жасау және жасанды интеллект күннен-күнге дамып келеді.
+    </p>
+
+    <p>
+        Мен IT саласын таңдадым, себебі бұл салада логикалық ойлау,
+        шығармашылық және үздіксіз даму маңызды рөл атқарады.
+    </p>
+
+    <section>
+        <h3>IT саласының артықшылықтары</h3>
+        <ul>
+            <li>Жоғары сұраныс</li>
+            <li>Қашықтан жұмыс істеу мүмкіндігі</li>
+            <li>Өзін-өзі дамыту</li>
+        </ul>
+    </section>
+</article>
+
+<article>
+    <h2>Студент кезіндегі оқу мен хобби</h2>
+    <time datetime="2026-01-25">27 қаңтар 2026</time>
+
+    <p>
+        Университетте оқу барысында тек теориямен шектелмей,
+        практика арқылы білімді нығайту өте маңызды.
+    </p>
+
+    <p>
+        Бос уақытымда музыка тыңдаумен айналысамын.
+    </p>
+
+    <section>
+        <h3>Менің хоббилерім</h3>
+        <ol>
+            <li>Спорт (Футбол)</li>
+            <li>Робототехника</li>
+            <li>Музыка тыңдау</li>
+        </ol>
+    </section>
+</article>
+
+</main>
+
+<footer>
+    <p>© 2026 Bolatbek Nurgissa</p>
+</footer>
+
+</body>
+</html>

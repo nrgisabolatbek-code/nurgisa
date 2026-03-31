@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Автоэксперт — Нұрғиса</title>
+
+<style>
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #eee;
+  line-height: 1.7;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(135deg, #0d6efd, #003580);
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav-container {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: white;
+  color: #0d6efd;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: #1a1a1a;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #0d6efd;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056d2;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  color: #0d6efd;
+  border-left: 5px solid #0d6efd;
+  padding-left: 10px;
+}
+
+/* BOX */
+.box {
+  background: #1f1f1f;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* SERVICES GRID */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.service {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  border: 1px solid #222;
+}
+
+.service:hover {
+  transform: translateY(-5px);
+  border-color: #0d6efd;
+}
+
+.service h3 {
+  margin-bottom: 10px;
+  color: #0d6efd;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .nav-container {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Автоэксперт Нұрғиса</div>
+  <nav class="nav-container">
+    <a href="index.html" class="nav-btn">Басты бет</a>
+    <a href="Авирэксперт.html" class="nav-btn">Автоэксперт</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Көлікті сатып алмас бұрын тексеріңіз</h1>
+  <p>Сенімді диагностика • Жасырын ақауларды анықтау • Заңды тексеру</p>
+  <a href="#contact" class="btn">Тексеруге жазылу</a>
+</section>
+
+<div class="container">
+
+<section>
+  <h2>Өзім туралы</h2>
+  <div class="box">
+    Мен — Нұрғиса, автокөліктерді тексеру және диагностика саласында
+    тәжірибесі бар автоэкспертпін. Клиенттерге қауіпсіз шешім қабылдауға көмектесемін.
+  </div>
+</section>
+
+<section>
+  <h2>Қызметтер</h2>
+  <div class="services">
+
+    <div class="service">
+      <h3>Толық диагностика</h3>
+      Қозғалтқыш, жүріс бөлігі, тежеу жүйесін тексеру.
+    </div>
+
+    <div class="service">
+      <h3>Бояу қабатын тексеру</h3>
+      Соғылған немесе жөнделген бөліктерді анықтау.
+    </div>
+
+    <div class="service">
+      <h3>Құжат тексеру</h3>
+      VIN-код және заңды тазалық.
+    </div>
+
+    <div class="service">
+      <h3>Кеңес беру</h3>
+      Көлік таңдау және баға келісу көмегі.
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Байланыс</h2>
+  <div class="box">
+     <strong>+7 777 679 4415</strong><br>
+     Астана<br>
+     24/7
+  </div>
+</section>
+
+</div>
+
+<footer>
+  © 2026 Автоэксперт Нұрғиса. Барлық құқықтар қорғалған.
+</footer>
+
+</body>
+</html>

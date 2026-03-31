@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Жеке визитка — Нұрғиса</title>
+
+<style>
+
+/* ===== Universal ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #13d6e1a2;
+  color: white;
+  padding: 25px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* NAV FLEX */
+.nav-container {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: white;
+  color: #13d6e1;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+section h2 {
+  color: #0d6efd;
+  border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* SERVICE CARDS */
+.service {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #e9ecef;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Bolatbek Nurgissa</div>
+
+  <nav class="nav-container">
+    <a href="index.html" class="nav-btn">Басты бет</a>
+    <a href="blog.html" class="nav-btn">Блог</a>
+    <a href="Авирэксперт.html" class="nav-btn">Автоэксперт</a>
+  </nav>
+</header>
+
+<div class="container">
+
+<section>
+  <h2>Өзім туралы</h2>
+  <p>
+    Мен Нұрғиса — автокөлікті тексеру және диагностика саласында
+    тәжірибесі бар автоэкспертпін.
+  </p>
+</section>
+
+<section>
+  <h2>Қызметтер</h2>
+
+  <div class="service">
+    <h3> Көлікті тексеру</h3>
+    <p>Техникалық жағдайын толық тексеру.</p>
+  </div>
+
+  <div class="service">
+    <h3> Бояу қабатын тексеру</h3>
+    <p>Соғылған-соғылмағанын анықтау.</p>
+  </div>
+
+</section>
+
+<section>
+  <h2>Байланыс</h2>
+  <p> Телефон: +7 777 679 44 15</p>
+  <p> Қала: Астана</p>
+</section>
+
+</div>
+
+<footer>
+  © 2026 Нұрғиса. Барлық құқықтар қорғалған.
+</footer>
+
+</body>
+</html>
